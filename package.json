@@ -1,0 +1,45 @@
+{
+    "name": "pausable-timeout",
+    "version": "1.0.0",
+    "description": "Pause/resume timeout utility",
+    "type": "module",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "require": "./dist/index.cjs"
+        }
+    },
+    "scripts": {
+        "build": "tsup src/index.ts --format esm,cjs --dts --out-dir dist --clean",
+        "prepublishOnly": "npm run build"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/mohammad-prb/pausable-timeout.git"
+    },
+    "keywords": [
+        "timeout",
+        "pausable",
+        "pause",
+        "resume",
+        "timer"
+    ],
+    "author": "Mohammad Pourbehzad <pspipm27@gmail.com>",
+    "sideEffects": false,
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/mohammad-prb/pausable-timeout/issues"
+    },
+    "homepage": "https://github.com/mohammad-prb/pausable-timeout",
+    "devDependencies": {
+        "tsup": "^8.0.0",
+        "typescript": "^5.8.2"
+    }
+}
