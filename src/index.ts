@@ -4,7 +4,7 @@ export default class Timeout {
     /**
      * The ID of the timeout.
      */
-    private id: number;
+    private id: ReturnType<typeof setTimeout>;  // For work in both Node.js and browser environments
 
     /**
      * The start time of the timeout.
